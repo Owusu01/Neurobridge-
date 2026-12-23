@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+@source './';
+@source '../preview';
+
+@theme {
+  --font-sans: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  --color-navy: #0b2545;
+  --color-navy-light: #17385f;
+  --color-ink: #0b2545;
+  --color-ink-soft: #465a75;
+  --color-line: #d8e3ed;
+  --color-field: #7f93a9;
+  --color-surface: #f4f8fb;
+  --color-mist: #e6f1f8;
+  --color-teal: #0a706b;
+  --color-teal-dark: #075e5a;
+  --color-teal-soft: #d9f0ee;
+  --color-aqua: #35c9bd;
+  --color-amber-ink: #7d4300;
+  --color-amber-soft: #fdefd8;
+  --color-danger: #a3262a;
+  --color-danger-soft: #fbe5e5;
+  --shadow-card: 0 1px 2px rgb(11 37 69 / 0.05), 0 6px 20px rgb(11 37 69 / 0.06);
+}
+
+@layer base {
+  /* Everything is sized in rem, so these two settings scale the whole app. */
+  html { scroll-padding: 5.5rem 0 7rem; } /* keeps focused items clear of the fixed bars */
+  html[data-text='comfortable'] { font-size: 112.5%; }
+  html[data-text='large'] { font-size: 131.25%; }
+  body { @apply bg-white font-sans text-base leading-normal text-ink antialiased; }
+  button:not(:disabled), select, summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-teal); outline-offset: 2px; border-radius: 6px; }
+  h1, h2, h3 { text-wrap: balance; @apply font-semibold; }
+  p { text-wrap: pretty; }
+}
+
+@layer components {
+  .page { @apply mx-auto flex w-full max-w-6xl flex-col gap-8; }
+  .page-narrow { @apply mx-auto flex w-full max-w-2xl flex-col gap-7; }
+  .title { @apply text-3xl leading-tight font-semibold tracking-[-0.015em] md:text-4xl; }
+  .heading { @apply text-xl leading-snug font-semibold md:text-2xl; }
+  .lead { @apply max-w-2xl text-lg text-ink-soft; }
+  .card { @apply rounded-2xl border border-line bg-white shadow-card; }
+  .link { @apply font-semibold text-teal underline underline-offset-4 hover:text-teal-dark; }
+  .input {
+    @apply min-h-12 w-full rounded-xl border border-field bg-white px-4 py-2.5 text-base text-ink placeholder:text-ink-soft;
+  }
+  select.input {
+    @apply appearance-none pr-11;
+    background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23465a75' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0s !important; animation-duration: 0s !important; scroll-behavior: auto !important; }
+}

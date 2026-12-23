@@ -1,0 +1,23 @@
+# The real service on Render. In Render: New > Blueprint, choose this repository, and set Blueprint Path to render.live.yaml.
+services:
+  - type: web
+    name: neurobridge
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    region: frankfurt
+    plan: starter # the smallest paid plan. Free plans cannot keep files
+    healthCheckPath: /api/health
+    autoDeployTrigger: "off" # you choose when a change goes live
+    disk:
+      name: neurobridge-data
+      mountPath: /data
+      sizeGB: 5 # can grow later, never shrink
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: APP_URL # your https:// address
+        sync: false
+      - key: SMTP_URL # smtp://LOGIN:KEY@HOST:587 from your email service
+        sync: false
+      - key: MAIL_FROM # NeuroBridge <hello@your-domain>
+        sync: false

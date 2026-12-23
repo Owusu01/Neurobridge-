@@ -1,0 +1,18 @@
+# The public demo on Render: a free static site with sample data. It runs in the visitor's browser and stores nothing.
+# The real service, with accounts and a database, is in render.live.yaml.
+services:
+  - type: web
+    name: neurobridge-demo
+    runtime: static
+    buildCommand: npm ci --include=dev && npm run preview:page
+    staticPublishPath: ./dist-preview
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
