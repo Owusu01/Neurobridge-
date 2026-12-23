@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "id": "kath",
+    "name": "Komfo Anokye Teaching Hospital",
+    "alt": "Main hospital block and gardens, Komfo Anokye Teaching Hospital",
+    "title": "Komfo Anokye Teaching Hospital, Kumasi",
+    "author": "OER Africa",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Komfo_Anokye_Teaching_Hospital,_Kumasi.jpg",
+    "year": "2007"
+  },
+  {
+    "id": "37mh",
+    "name": "37 Military Hospital",
+    "alt": "Entrance of 37 Military Hospital",
+    "title": "Entrance of the 37 Military Hospital",
+    "author": "Flixtey",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_37_Military_Hospital.jpg",
+    "year": ""
+  },
+  {
+    "id": "ugmc",
+    "name": "University of Ghana Medical Centre",
+    "alt": "Buildings and grounds, University of Ghana Medical Centre",
+    "title": "University of Ghana Medical Centre 04",
+    "author": "Jwale2",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:University_of_Ghana_Medical_Centre_04.jpg",
+    "year": "2020"
+  },
+  {
+    "id": "kbth",
+    "name": "Korle Bu Teaching Hospital",
+    "alt": "Korle Bu Teaching Hospital seen from the road",
+    "title": "Korle-Bu Teaching Hospital",
+    "author": "Fquasie",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korle-Bu_Teaching_Hospital.jpg",
+    "year": "2021"
+  },
+  {
+    "id": "bank",
+    "name": "The Bank Hospital",
+    "alt": "Front of The Bank Hospital",
+    "title": "The Bank Hospital Ghana",
+    "author": "Amuzujoe",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Bank_Hospital_Ghana.jpg",
+    "year": "2022"
+  }
+]

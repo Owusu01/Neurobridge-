@@ -2,7 +2,7 @@
 # The real service, with accounts and a database, is in render.live.yaml.
 services:
   - type: web
-    name: neurobridge-demo
+    name: neurobridge-ghana
     runtime: static
     buildCommand: npm ci --include=dev && npm run preview:page
     staticPublishPath: ./dist-preview
